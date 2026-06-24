@@ -1,0 +1,136 @@
+
+body {
+    background-color: #f8f9fa ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1e1e2f;
+}
+
+#navbar {
+    background-color: #ffffff ;
+    border-bottom: 1px solid #eef0f2;
+    padding: 12px 0;
+}
+
+#navbar .brand-icon .icon i {
+    font-size: 1.8rem;
+}
+
+#navbar .brand-icon .caption h3 {
+    color: #1e1e2f;
+}
+
+#navbar .brand-icon .caption p {
+    color: #8c98a5 ;
+    font-size: 0.75rem;
+    margin-top: -2px;
+}
+
+#navbar .navbar-nav img {
+    object-fit: cover;
+}
+
+.hero-content {
+    background-color: #ffffff !;
+    border-radius: 12px ;
+    border-left: 4px solid #ced4da; 
+}
+
+.hero-content.blue {
+    border-left-color: #6366f1 !; 
+}
+
+.hero-content.orange {
+    border-left-color: #ffc107 !;
+}
+
+.hero-content.red {
+    border-left-color: #dc3545 !; 
+}
+
+
+.shadow-sm {
+    box-shadow: 0 2px 4px rgba(0,0,0,.04) !;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shadow-sm:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,.08) !;
+}
+
+.contacts .bg-white {
+    border-radius: 12px;
+}
+
+
+#seachInput {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px 12px 12px 45px ; 
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+#seachInput:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.15);
+}
+
+.position-relative i.fa-search {
+    color: #a0aec0;
+    font-size: 1rem;
+}
+
+#main-sec .card {
+    border: none ;
+    border-radius: 12px ;
+    background-color: #ffffff ;
+}
+
+
+#main-sec .card:has(.favorites) {
+    border-top: 4px solid #ffc107 ;
+}
+
+#main-sec .card:has(.emergency) {
+    border-top: 4px solid #dc3545 ;
+}
+
+
+.favorites-list, .emergency-list {
+    min-height: 20px;
+}
+
+.modal-content {
+    border-radius: 16px ;
+    border: none ;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1) ;
+}
+
+.form-label {
+    color: #4a5568;
+    font-size: 0.9rem;
+}
+
+.form-control, .form-select {
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #198754;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.15);
+}
+
+.form-check-input:checked {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.contact-item {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid #eef0f2;
+}
